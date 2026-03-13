@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Zen Tab Manager",
+  "version": "1.0.0",
+  "description": "按域名分组管理标签页，支持搜索和批量操作",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zen-tab-manager@example.com",
+      "strict_min_version": "109.0"
+    }
+  },
+  "permissions": [
+    "tabs"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon.png"
+    },
+    "default_title": "Zen Tab Manager",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon.png"
+  }
+}
